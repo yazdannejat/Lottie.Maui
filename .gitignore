@@ -1,0 +1,18 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.cache
+*.log
+
+# Rider
+.idea/
+
+# MAUI / Android
+*.keystore
+*.jks
+
+# mac
+.DS_Store

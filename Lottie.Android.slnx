@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Lottie.Android/Lottie.Android.csproj" />
+  <Project Path="Lottie.Maui/Lottie.Maui.csproj" />
+  <Project Path="Lottie.Sample/Lottie.Sample.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

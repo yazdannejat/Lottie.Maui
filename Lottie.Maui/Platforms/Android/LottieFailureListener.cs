@@ -1,0 +1,25 @@
+﻿using Android.Runtime;
+using Com.Airbnb.Lottie;
+using System;
+
+namespace Lottie.Maui.Platforms.Android
+{
+    public class LottieFailureListener : Java.Lang.Object, ILottieListener
+    {
+        public LottieFailureListener(IntPtr handle, JniHandleOwnership transfer) : base(handle, transfer)
+        {
+        }
+
+        public LottieFailureListener()
+        {
+        }
+
+        public Action<Exception> OnResultImpl { get; set; }
+
+        public void OnResult(Java.Lang.Object p0)
+        {
+            var javaError = p0?.ToString();
+            OnResultImpl?.Invoke(new Exception(javaError));
+        }
+    }
+}
